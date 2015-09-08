@@ -25,7 +25,8 @@ globs -> global constants (needs documentation.  try looking in setparams and mk
 procargs -> do simple error checking on command line inputs and then pass them to the main control, more error checking is done in the next package, errcheck  
   
 errcheck latfit/extract/errcheck  
-this part has the detailed error checking of the command line inputs.  there are corresponding modules depending on which parameter the program is trying to extract from the user input.  
+this part has the detailed error checking of the command line inputs.  there are corresponding modules depending on which parameter the program is trying to extract from the user input.  One module to note:  
+xstep_err -> It process command line input about the step size taken when processing a folder of files.  It assumes that the step size is 1 unit if no input is given when the program (latfit) is initially called.  
   
 extract latfit/extract  
 file i/o is here  
