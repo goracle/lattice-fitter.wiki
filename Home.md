@@ -29,8 +29,8 @@ this part has the detailed error checking of the command line inputs.  there are
   
 extract latfit/extract  
 file i/o is here  
-extract -> the main control part of the extraction tools, gets the covariance matrix and averages from file(s)
-simple_proc_file, get_ccovandcoords -> get that stuff from a single file with a precomputed covariance matrix
+extract -> the main control part of the extraction tools, gets the covariance matrix and averages from file(s)  
+simple_proc_file, get_ccovandcoords -> get that stuff from a single file with a precomputed covariance matrix  
 proc_folder, proc_file -> get that stuff from a folder with a bunch of jackknife block data  
   
 checks latfit/checks  
