@@ -1,12 +1,28 @@
 Welcome to the lattice-fitter wiki!  
   
 how to run:  
-clone, then  
-cd to lattice-fitter/  
+  
+clone  
+
 then  
+  
+cd to lattice-fitter/  
+  
+then, to install, do (with admin priveleges)  
+  
+python setup.py develop    
+  
+to run, do  
+latfit <options, try -h for usage info>  
+  
+to uninstall, do  
+  
+python setup.py develop -u  
+  
+in the lattice-fitter directory.  Alternatively, if you have the dependencies installed, try  
 python -m latfit <input options go here.  try -h for usage info>  
   
-there's no device dependent installation file yet.  hopefully you have the dependencies already or can get them depending on error message.  when I have time I'll add one/learn how to add one, not necessarily in that order!  
+there's no confirmed device dependent installation file yet.  hopefully you have the dependencies already or can get them depending on error message.  
   
 Here's what it does (I'm mostly speaking colloquially below; don't take this too literally, I may not be getting my python terminology correct):  
   
