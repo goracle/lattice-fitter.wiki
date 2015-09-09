@@ -13,7 +13,7 @@ then, to install, do (with admin priveleges)
 python setup.py develop    
   
 to run, do  
-latfit <options, try -h for usage info>  
+latfit \<options, try -h for usage info\>  
   
 to uninstall, do  
   
