@@ -27,8 +27,8 @@ there's no confirmed device dependent installation file yet.  hopefully you have
 Here's what it does (I'm mostly speaking colloquially below; don't take this too literally, I may not be getting my python terminology correct):  
   
 Process a whole bunch of files, or just one with a precomputed covariance matrix; then take that covariance matrix and averages and fit the function.  
-Currently, the whole bunch of files method assumes jackknife blocks as the data points and so applies a hard coded (n-1) correction to the covariance matrix entries.  
-    
+  
+\<everything below is out of date\>      
 layout of the source code, in order of the program logic (try feeding -h to the program to see usage info)  
   
 format is  
