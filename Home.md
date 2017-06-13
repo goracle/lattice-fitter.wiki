@@ -10,7 +10,8 @@ cd to lattice-fitter/
   
 then, to install, do (with admin priveleges)  
   
-python setup.py develop    
+python setup.py develop
+(if you are using a more up to date version, substitute python3 for python)
   
 to run, do  
 latfit \<options, try -h for usage info\>  
