@@ -19,10 +19,10 @@ latfit \<options, try -h for usage info\>
   
 to uninstall, do  
   
-python setup.py develop -u  
+python3 setup.py develop -u  
   
 in the lattice-fitter directory.  Alternatively, if you have the dependencies installed, try  
-python -m latfit \<input options go here.  try -h for usage info\>  
+python3 -m latfit \<input options go here.  try -h for usage info\>  
   
 there's no confirmed device dependent installation file yet.  hopefully you have the dependencies already or can get them depending on error message.  
   
