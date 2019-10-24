@@ -12,8 +12,6 @@ then, to install, do (with admin priveleges)
   
 python3 setup.py develop
 
-(if you are using a more up to date version, substitute python3 for python)
-  
 to run, do  
 latfit \<options, try -h for usage info\>  
   
